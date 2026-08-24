@@ -1,0 +1,9 @@
+uBridge version 0.9.16 running with Npcap version 1.72, based on libpcap version 1.10.2-PRE-GIT
+Hypervisor TCP control server started (IP localhost port 57003).
+UDP tunnel connecting from local port 10110 to IPv4 addresss 127.0.0.1 on port 10109
+UDP tunnel connecting from local port 10022 to IPv4 addresss 192.168.172.128 on port 20172
+Source NIO listener thread for VPCS-33652a2e-6794-4c3f-9378-93a9077a13bd has started
+Destination NIO listener thread for VPCS-33652a2e-6794-4c3f-9378-93a9077a13bd has started
+Hypervisor: closing control sockets.
+Hypervisor: closing remote client connections.
+Hypervisor: stopped.

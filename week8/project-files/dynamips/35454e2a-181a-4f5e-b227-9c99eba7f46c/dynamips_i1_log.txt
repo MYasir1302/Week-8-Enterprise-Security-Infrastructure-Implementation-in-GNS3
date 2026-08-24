@@ -1,0 +1,185 @@
+Aug 22 10:23:18.549 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Aug 22 10:23:18.549 HYPERVISOR: Started on IP = localhost, TCP port = 65020.
+Aug 22 10:23:19.035 HYPERVISOR: exec_cmd: hypervisor version 
+Aug 22 10:23:19.036 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\week8\project-files\dynamips 
+Aug 22 10:23:19.042 GENERAL: working_dir=C:\Users\HP\GNS3\projects\week8\project-files\dynamips
+Aug 22 10:23:19.042 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\week8\project-files\dynamips\507b5ce8-5454-42f8-ba08-9d881d2194fa 
+Aug 22 10:23:19.042 GENERAL: working_dir=C:\Users\HP\GNS3\projects\week8\project-files\dynamips\507b5ce8-5454-42f8-ba08-9d881d2194fa
+Aug 22 10:23:19.042 HYPERVISOR: exec_cmd: vm create Dist-SW1 1 c3725 
+Aug 22 10:23:19.044 VM: VM Dist-SW1 created.
+Aug 22 10:23:19.044 HYPERVISOR: exec_cmd: vm set_con_tcp_port Dist-SW1 5000 
+Aug 22 10:23:19.045 HYPERVISOR: exec_cmd: c3725 get_mac_addr Dist-SW1 
+Aug 22 10:23:19.045 HYPERVISOR: exec_cmd: vm set_disk0 Dist-SW1 1 
+Aug 22 10:23:19.045 HYPERVISOR: exec_cmd: vm set_exec_area Dist-SW1 64 
+Aug 22 10:23:19.046 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:19.046 HYPERVISOR: exec_cmd: vm set_idle_pc Dist-SW1 0x602649b4 
+Aug 22 10:23:19.047 HYPERVISOR: exec_cmd: vm set_ios Dist-SW1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 10:23:19.048 HYPERVISOR: exec_cmd: c3725 set_mac_addr Dist-SW1 c201.44c4.0000 
+Aug 22 10:23:19.048 HYPERVISOR: exec_cmd: vm set_nvram Dist-SW1 256 
+Aug 22 10:23:19.048 HYPERVISOR: exec_cmd: vm set_ram Dist-SW1 256 
+Aug 22 10:23:19.048 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:19.048 HYPERVISOR: exec_cmd: vm slot_add_binding Dist-SW1 1 0 NM-16ESW 
+Aug 22 10:23:19.050 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:19.050 HYPERVISOR: exec_cmd: vm slot_add_binding Dist-SW1 0 32 WIC-1T 
+Aug 22 10:23:19.051 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:19.051 HYPERVISOR: exec_cmd: vm slot_add_binding Dist-SW1 0 48 WIC-2T 
+Aug 22 10:23:25.273 HYPERVISOR: exec_cmd: nio create_udp udp-6ccbce32-d895-4b90-ba17-519cceec20fd 10001 127.0.0.1 10002 
+Aug 22 10:23:25.521 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Dist-SW1 0 0 udp-6ccbce32-d895-4b90-ba17-519cceec20fd 
+Aug 22 10:23:25.521 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:27.184 HYPERVISOR: exec_cmd: nio create_udp udp-326ce9da-6fa8-4be2-ba02-aad90afb0a6e 10010 127.0.0.1 10011 
+Aug 22 10:23:27.188 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Dist-SW1 0 1 udp-326ce9da-6fa8-4be2-ba02-aad90afb0a6e 
+Aug 22 10:23:27.188 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:27.286 HYPERVISOR: exec_cmd: nio create_udp udp-bd1f32f0-3739-4c77-b0bb-7fd4f421c42c 10013 127.0.0.1 10014 
+Aug 22 10:23:27.291 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Dist-SW1 1 0 udp-bd1f32f0-3739-4c77-b0bb-7fd4f421c42c 
+Aug 22 10:23:27.293 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:23:27.762 HYPERVISOR: exec_cmd: nio create_udp udp-3673d032-3890-468c-b582-707a47f8bd6c 10029 127.0.0.1 10030 
+Aug 22 10:23:27.768 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Dist-SW1 1 1 udp-3673d032-3890-468c-b582-707a47f8bd6c 
+Aug 22 10:23:27.768 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:24:15.109 HYPERVISOR: exec_cmd: vm create Ghost 0 c3725 
+Aug 22 10:24:15.110 VM: VM Ghost created.
+Aug 22 10:24:15.111 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 10:24:15.112 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Aug 22 10:24:15.112 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-256.ghost 
+Aug 22 10:24:15.112 HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+Aug 22 10:24:15.112 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 22 10:24:15.112 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Aug 22 10:24:15.113 HYPERVISOR: exec_cmd: vm start Ghost 
+Aug 22 10:24:15.470 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 22 10:24:15.471 HYPERVISOR: exec_cmd: vm stop Ghost 
+Aug 22 10:24:15.530 VM: VM Ghost shutdown.
+Aug 22 10:24:15.531 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Aug 22 10:24:15.532 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Aug 22 10:24:15.532 VM: VM Ghost destroyed.
+Aug 22 10:24:15.550 HYPERVISOR: exec_cmd: vm set_ghost_status Dist-SW1 2 
+Aug 22 10:24:15.551 HYPERVISOR: exec_cmd: vm set_ghost_file Dist-SW1 C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-256.ghost 
+Aug 22 10:24:15.551 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:24:15.552 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg 
+Aug 22 10:24:15.553 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 10:24:45.839 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:24:45.851 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:43:54.714 HYPERVISOR: exec_cmd: vm set_ios Dist-SW1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 10:44:13.640 HYPERVISOR: exec_cmd: vm set_ios Dist-SW1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 10:44:18.632 HYPERVISOR: exec_cmd: vm set_ios Dist-SW1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 10:48:58.157 HYPERVISOR: exec_cmd: vm set_ios Dist-SW1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 10:49:46.107 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:49:46.120 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:58:20.709 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:58:20.709 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 10:58:20.810 VM: VM Dist-SW1 shutdown.
+Aug 22 10:58:20.813 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:58:20.815 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 10:58:20.816 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 10:58:20.817 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 10:58:51.117 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:58:51.130 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:59:21.121 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 10:59:21.138 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:01:40.360 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:01:40.360 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 11:01:40.501 VM: VM Dist-SW1 shutdown.
+Aug 22 11:01:40.502 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:01:40.505 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:01:40.506 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 11:01:40.506 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 11:01:43.229 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:01:43.229 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 11:01:43.398 VM: VM Dist-SW1 shutdown.
+Aug 22 11:01:43.400 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:01:43.403 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:01:43.404 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 11:01:43.404 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 11:02:13.682 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:02:13.697 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:02:43.676 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:02:43.691 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:17:18.513 HYPERVISOR: exec_cmd: vm set_ram Dist-SW1 512 
+Aug 22 11:17:18.514 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:17:18.514 HYPERVISOR: exec_cmd: vm set_idle_pc_online Dist-SW1 0 0x60c09aa0 
+Aug 22 11:17:18.514 HYPERVISOR: exec_cmd: vm set_disk0 Dist-SW1 0 
+Aug 22 11:17:18.515 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:17:26.039 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:17:47.417 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:17:47.417 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 11:17:47.542 VM: VM Dist-SW1 shutdown.
+Aug 22 11:17:47.544 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:18:00.113 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:18:00.116 HYPERVISOR: exec_cmd: vm slot_remove_binding Dist-SW1 1 0 
+Aug 22 11:18:00.117 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:18:00.117 HYPERVISOR: exec_cmd: vm slot_add_binding Dist-SW1 1 0 NM-1FE-TX 
+Aug 22 11:18:00.117 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:18:00.118 HYPERVISOR: exec_cmd: vm slot_add_binding Dist-SW1 2 0 NM-1FE-TX 
+Aug 22 11:18:15.135 HYPERVISOR: exec_cmd: vm create Ghost 0 c3725 
+Aug 22 11:18:15.136 VM: VM Ghost created.
+Aug 22 11:18:15.137 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 11:18:15.137 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Aug 22 11:18:15.137 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-512.ghost 
+Aug 22 11:18:15.138 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+Aug 22 11:18:15.138 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 22 11:18:15.138 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Aug 22 11:18:15.139 HYPERVISOR: exec_cmd: vm start Ghost 
+Aug 22 11:18:15.496 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 22 11:18:15.497 HYPERVISOR: exec_cmd: vm stop Ghost 
+Aug 22 11:18:15.560 VM: VM Ghost shutdown.
+Aug 22 11:18:15.561 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Aug 22 11:18:15.562 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Aug 22 11:18:15.562 VM: VM Ghost destroyed.
+Aug 22 11:18:15.582 HYPERVISOR: exec_cmd: vm set_ghost_status Dist-SW1 2 
+Aug 22 11:18:15.582 HYPERVISOR: exec_cmd: vm set_ghost_file Dist-SW1 C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-512.ghost 
+Aug 22 11:18:15.583 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:18:15.584 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 11:18:15.584 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 11:19:06.259 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:19:06.259 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 11:19:06.297 VM: VM Dist-SW1 shutdown.
+Aug 22 11:19:06.298 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:19:11.505 HYPERVISOR: exec_cmd: vm set_ghost_status Dist-SW1 2 
+Aug 22 11:19:11.505 HYPERVISOR: exec_cmd: vm set_ghost_file Dist-SW1 C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-512.ghost 
+Aug 22 11:19:11.506 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:19:11.507 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 11:19:11.507 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 11:19:50.918 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:19:50.918 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 11:19:50.962 VM: VM Dist-SW1 shutdown.
+Aug 22 11:19:50.964 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:20:06.620 HYPERVISOR: exec_cmd: vm set_ram Dist-SW1 256 
+Aug 22 11:20:21.164 HYPERVISOR: exec_cmd: vm set_ghost_status Dist-SW1 2 
+Aug 22 11:20:21.164 HYPERVISOR: exec_cmd: vm set_ghost_file Dist-SW1 C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-256.ghost 
+Aug 22 11:20:21.165 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 11:20:21.175 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 11:20:21.176 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 11:20:51.462 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:20:51.474 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:57:00.198 HYPERVISOR: exec_cmd: vm set_ios Dist-SW1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T5.image 
+Aug 22 11:57:21.579 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 11:57:21.594 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 12:00:15.315 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:00:15.315 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 12:00:15.426 VM: VM Dist-SW1 shutdown.
+Aug 22 12:00:15.427 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 12:00:27.773 HYPERVISOR: exec_cmd: vm set_ghost_status Dist-SW1 2 
+Aug 22 12:00:27.774 HYPERVISOR: exec_cmd: vm set_ghost_file Dist-SW1 C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-256.ghost 
+Aug 22 12:00:27.774 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:00:27.775 HYPERVISOR: exec_cmd: vm set_config Dist-SW1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Aug 22 12:00:27.775 HYPERVISOR: exec_cmd: vm start Dist-SW1 
+Aug 22 12:00:47.938 HYPERVISOR: exec_cmd: vm set_ghost_status Dist-SW1 2 
+Aug 22 12:00:47.938 HYPERVISOR: exec_cmd: vm set_ghost_file Dist-SW1 C:\Users\HP\GNS3\projects\week8\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T5.image-256.ghost 
+Aug 22 12:00:47.938 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:00:58.085 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 12:00:58.101 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 12:02:15.373 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:02:15.374 HYPERVISOR: exec_cmd: vm stop Dist-SW1 
+Aug 22 12:02:15.520 VM: VM Dist-SW1 shutdown.
+Aug 22 12:02:15.522 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 12:03:03.921 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:03:03.921 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding Dist-SW1 0 0 
+Aug 22 12:03:03.923 HYPERVISOR: exec_cmd: nio delete udp-6ccbce32-d895-4b90-ba17-519cceec20fd 
+Aug 22 12:03:04.017 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:03:04.018 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding Dist-SW1 0 1 
+Aug 22 12:03:04.019 HYPERVISOR: exec_cmd: nio delete udp-326ce9da-6fa8-4be2-ba02-aad90afb0a6e 
+Aug 22 12:03:04.226 HYPERVISOR: exec_cmd: vm get_status Dist-SW1 
+Aug 22 12:03:04.226 HYPERVISOR: exec_cmd: vm extract_config Dist-SW1 
+Aug 22 12:03:04.228 HYPERVISOR: exec_cmd: vm delete Dist-SW1 
+Aug 22 12:03:04.228 VM: VM Dist-SW1 destroyed.
+Aug 22 12:03:04.229 HYPERVISOR: exec_cmd: hypervisor stop 
+Aug 22 12:03:04.526 HYPERVISOR: Stopped.
+Aug 22 12:03:04.526 GENERAL: reset done.
